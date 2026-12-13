@@ -30,19 +30,7 @@
 <body>
 
 <div class="box">
-  <div class="school-header">
-    <h2>सरस्वती शिशु मंदिर महुडिया बडोद आगर मालवा (मध्यप्रदेश)</h2>
-    <p>परीक्षा परिणाम अंक तालिका (Exam Result Mark Sheet)</p>
-    <p>सत्र 2026-27</p>
-  </div>
-
-  <div class="no-print">
-    <input type="text" id="rollInput" placeholder="रोल नंबर दर्ज करें (जैसे: 77701)">
-    <br>
-    <button onclick="checkResult()">परिणाम देखें</button>
-  </div>
-
-  <div id="resultArea"></div>
+  <div class="school-header
 </div>
 
 <script>
@@ -154,16 +142,10 @@
         </table>
 
         <div class="disclaimer">
-          यह वास्तविक परीक्षा परिणाम तालिका नहीं है वार्षिक परीक्षा परिणाम पृथक से घोषित किए जाएंगे
-        </div>
-
-        <button class="print-btn no-print" onclick="window.print()">मार्कशीट प्रिंट करें</button>
-      `;
-    } else {
+          यह वास्तविक परीक्षा परिणाम तालिका नहीं है वार्षिक परीक्षा परिणा
       area.innerHTML = `<p style="color:red; margin-top:15px;">यह रोल नंबर नहीं मिला! कृपया सही रोल नंबर (77701 - 77705) डालें।</p>`;
     }
   }
 </script>
 
-</body>
-</html>
+</
